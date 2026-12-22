@@ -1,0 +1,1086 @@
+{
+  "metadata": {
+    "university": "University of Edinburgh",
+    "language": "en",
+    "collected_on": "2026-12-16",
+    "version": "1.4",
+    "note": "Answers paraphrased from official University of Edinburgh pages (see link/source). Verify before use; procedures change yearly. Patterns must be correctly spelled: the query normaliser builds its vocabulary from them."
+  },
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "Conversation",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Hiya",
+        "Is anyone there?",
+        "Hello bot",
+        "hi there",
+        "heyy",
+        "yo",
+        "Howdy",
+        "Greetings",
+        "hello, I need some help"
+      ],
+      "responses": [
+        "Hello! I'm the Edinburgh Student Services assistant. Ask me about registration, exams, fees, documents or student services.",
+        "Hi there! How can I help you with your studies at the University of Edinburgh today?"
+      ],
+      "link": "",
+      "source": "",
+      "last_verified": "",
+      "context_set": ""
+    },
+    {
+      "tag": "goodbye",
+      "category": "Conversation",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "See you",
+        "Talk to you later",
+        "I'm done",
+        "That's all",
+        "Bye bye",
+        "Have a nice day",
+        "Catch you later",
+        "I have to go",
+        "ok bye",
+        "cya",
+        "Good night"
+      ],
+      "responses": [
+        "Goodbye, and good luck with your studies!",
+        "See you soon! Come back any time you have a question."
+      ],
+      "link": "",
+      "source": "",
+      "last_verified": "",
+      "context_set": ""
+    },
+    {
+      "tag": "thanks",
+      "category": "Conversation",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thanks a lot",
+        "Thank you so much",
+        "That's helpful",
+        "Great, thanks",
+        "Cheers",
+        "Thx",
+        "ty",
+        "Much appreciated",
+        "Perfect thank you",
+        "That helped",
+        "Awesome thanks",
+        "Many thanks"
+      ],
+      "responses": [
+        "You're welcome! Anything else I can help with?",
+        "Happy to help! Feel free to ask another question."
+      ],
+      "link": "",
+      "source": "",
+      "last_verified": "",
+      "context_set": ""
+    },
+    {
+      "tag": "bot_identity",
+      "category": "Conversation",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "Are you a robot?",
+        "Are you human?",
+        "What is your name?",
+        "Who made you?",
+        "Am I talking to a real person?",
+        "Are you an AI?",
+        "What kind of bot are you?",
+        "Who created this chatbot?",
+        "Are you a bot",
+        "what should I call you"
+      ],
+      "responses": [
+        "I'm a student-services FAQ chatbot built as a university project. My answers come from the University of Edinburgh's official web pages, so always check the linked page for the latest information.",
+        "I'm an automated assistant, not a person. I answer common questions using official University of Edinburgh pages."
+      ],
+      "link": "",
+      "source": "",
+      "last_verified": "",
+      "context_set": ""
+    },
+    {
+      "tag": "help",
+      "category": "Conversation",
+      "patterns": [
+        "What can you do?",
+        "Help",
+        "What can I ask you?",
+        "What do you know?",
+        "How can you help me?",
+        "What topics do you cover?",
+        "Show me what you can answer",
+        "I need help",
+        "menu",
+        "options",
+        "What questions can you answer?",
+        "How does this work?"
+      ],
+      "responses": [
+        "I can help with: annual registration, tuition fees, exam timetables and rules, resits, coursework extensions, exceptional circumstances, appeals, official documents (transcripts, proof of student status), student card, library, accommodation, wellbeing, disability support, visas, careers and who to contact.",
+        "Try asking things like: 'How do I find my exam timetable?', 'How do I apply for an extension?', 'How do I get a transcript?' or 'Who do I contact about accommodation?'"
+      ],
+      "link": "",
+      "source": "",
+      "last_verified": "",
+      "context_set": ""
+    },
+    {
+      "tag": "annual_registration",
+      "category": "Registration",
+      "patterns": [
+        "Why do I have to register every year?",
+        "How do I complete my annual registration?",
+        "Where do I find the registration form?",
+        "How do I access my registration?",
+        "How do I matriculate?",
+        "What is matriculation?",
+        "Do continuing students need to register?",
+        "Where is annual registration in MyEd?",
+        "registration link",
+        "I can't find my registration email",
+        "How to register for the new academic year",
+        "Is registration mandatory?",
+        "Do I need to register again in second year?",
+        "How do I enrol for this year",
+        "online registration form",
+        "complete registration MyEd"
+      ],
+      "responses": [
+        "All students, including continuing students, must matriculate every academic year, and annual registration is a required step. You receive an email with a link at the start of the year, or go to MyEd > Accounts > Progression > My Student Record.",
+        "Annual registration is compulsory each year (it is also needed for funders to release loan payments). Access it from the email link sent at the start of the year or via MyEd > Accounts > Progression > My Student Record."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "registration_not_completed",
+      "category": "Registration",
+      "patterns": [
+        "What happens if I don't complete registration?",
+        "I missed the registration deadline",
+        "What if I don't register?",
+        "Can I study without registering?",
+        "Consequences of not registering",
+        "I forgot to do my registration",
+        "Will I be withdrawn if I don't register?",
+        "I haven't registered yet is that a problem",
+        "Do I lose my place if I don't register?",
+        "registration not done",
+        "late registration"
+      ],
+      "responses": [
+        "If you don't complete registration you cannot complete matriculation or continue your programme, and you risk being withdrawn for non-engagement. Complete it as soon as possible via MyEd > Accounts > Progression > My Student Record.",
+        "Not registering is serious: matriculation can't be completed and you may be withdrawn for non-engagement. Finish your registration in MyEd as soon as you can."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "registration_form_navigation",
+      "category": "Registration",
+      "patterns": [
+        "Is my registration progress saved if I exit?",
+        "How do I navigate the registration form?",
+        "Will I be logged out if I exit registration?",
+        "Can I save my registration and continue later?",
+        "How does the registration form work?",
+        "Save and exit registration",
+        "Can I go back to a previous question in the form?",
+        "Registration form is long, can I stop halfway?",
+        "does save & exit log me out",
+        "how to move between sections of the registration form"
+      ],
+      "responses": [
+        "The form has one question per page. Use the left-hand section navigation (ticks show completed sections), 'Save & Continue', 'Save & Exit' or the 'Back' link. 'Save & Exit' saves your answers and does not log you out of your University account, so log out separately on public computers.",
+        "Yes, your answers are saved when you choose 'Save & Exit', and you can come back later. It won't log you out of your University account."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "update_personal_details",
+      "category": "Registration",
+      "patterns": [
+        "How do I change my address?",
+        "How do I update my contact details?",
+        "I moved, how do I update my address?",
+        "How do I change my phone number?",
+        "Update personal details",
+        "My personal details changed",
+        "Why do I need a term-time and a home address?",
+        "What is a trusted contact?",
+        "Why do I need a trusted contact?",
+        "Change my email on my student record",
+        "Where do I see my personal details?",
+        "edit my details in MyEd"
+      ],
+      "responses": [
+        "Update contact details in MyEd > Accounts > Profile and Personal Details > Contact details. For other changes, see 'Making changes to your student record'. The term-time address is used during term and the permanent address outside term; your trusted contact can be informed quickly in urgent situations.",
+        "Contact details are updated in MyEd > Accounts > Profile and Personal Details > Contact details. You can view your programme and personal details in MyEd > Accounts > Progression > My Student Record."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "change_programme",
+      "category": "Registration",
+      "patterns": [
+        "How do I change my programme?",
+        "Can I switch degree?",
+        "I want to change my course of study",
+        "How do I transfer to another programme?",
+        "Change degree programme",
+        "I'm in the wrong programme",
+        "How to change my major",
+        "Can I move to a different degree?",
+        "programme change request",
+        "switch to another programme as a continuing student"
+      ],
+      "responses": [
+        "New students should email futurestudents@ed.ac.uk. Continuing students should contact their School directly about a programme change.",
+        "Programme changes go through Admissions for new students (futurestudents@ed.ac.uk) and through your School for continuing students."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "defer_or_decline_offer",
+      "category": "Registration",
+      "patterns": [
+        "Can I defer my entry?",
+        "How do I defer my start date?",
+        "How do I decline my offer?",
+        "I want to start next year instead",
+        "Can I postpone my studies?",
+        "Decline my place",
+        "I don't want to come anymore",
+        "My start date is wrong",
+        "Why does my start date show the 1st of the month?",
+        "How do I withdraw before starting?",
+        "defer offer to next year",
+        "cancel my offer"
+      ],
+      "responses": [
+        "Start dates come from your offer and deferral may not be possible; discuss it with Admissions at futurestudents@ed.ac.uk. New students can decline their offer inside the registration application, but this removes your place and cannot be reversed. Continuing students who want to withdraw should contact their School.",
+        "For deferrals or wrong start/end dates, contact Admissions at futurestudents@ed.ac.uk. Declining an offer in the registration application is permanent."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "choose_courses",
+      "category": "Registration",
+      "patterns": [
+        "When can I choose my courses?",
+        "How do I pick my courses?",
+        "Course selection",
+        "Where can I browse courses?",
+        "What is Path?",
+        "How do I enrol in courses?",
+        "Which courses should I take?",
+        "course registration",
+        "Can I preselect my courses?",
+        "Who approves my course choices?",
+        "tool to plan my courses and timetable",
+        "choose options for next semester"
+      ],
+      "responses": [
+        "Discuss your course options with your School contact. You can browse courses and see timetables in Path (path.is.ed.ac.uk), a visual course selection tool; some Schools let you pre-select courses for discussion.",
+        "Course choices are agreed with your School contact. Use Path (path.is.ed.ac.uk) to explore courses and their timetables."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "school_contact",
+      "category": "Registration",
+      "patterns": [
+        "Who is my School contact?",
+        "How do I find my student adviser?",
+        "Who is my personal tutor?",
+        "Who do I ask about my studies?",
+        "Where can I see my named contact?",
+        "Who is responsible for my programme?",
+        "I need to talk to someone in my school",
+        "Find my student support contact",
+        "who should I contact for academic questions",
+        "my school office contact",
+        "Who supervises my programme?",
+        "I want to discuss my course choices with someone",
+        "where is my named contact shown in MyEd",
+        "who in my school can advise me",
+        "I need academic advice about my degree"
+      ],
+      "responses": [
+        "Your School allocates you a named contact. You'll find it on the Programme page of My Student Record (MyEd > Accounts > Progression > My Student Record). For questions about your studies, contact your School or your Student Adviser.",
+        "Check MyEd > Accounts > Progression > My Student Record (Programme page) for your named School contact."
+      ],
+      "link": "https://registryservices.ed.ac.uk/student-systems/support-guidance/students/matriculation/completing-registration/registration-faqs",
+      "source": "Registry Services - Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "tuition_fees_payment",
+      "category": "Fees & Finance",
+      "patterns": [
+        "How do I pay my tuition fees?",
+        "When do I have to pay my fees?",
+        "Can I pay in instalments?",
+        "Instalment plan",
+        "Do I pay fees during registration?",
+        "How to pay tuition",
+        "Payment options for fees",
+        "Can I pay my fees in parts?",
+        "What is the financial registration form?",
+        "Register how you will pay your tuition fees",
+        "I am self-funded how do I pay",
+        "Where do I see my invoice?",
+        "tuition fee deadline",
+        "pay fees by card or bank transfer",
+        "My sponsor pays my fees what do I do?",
+        "I have a scholarship, do I still register for fees?",
+        "what if my loan only covers part of my fees"
+      ],
+      "responses": [
+        "Confirming funding or arranging payment is part of online registration, and you repeat it at the start of every year of your programme. Self-funded students pay their own fees and can usually choose to pay in full or by instalments; externally funded students (SAAS, Student Finance, a sponsor) have the money paid to the University; internally funded students have a University award applied to their fees. If a loan or scholarship covers only part, you pay the rest yourself. Check the fees pages for the current instalment plan and dates.",
+        "Fees are arranged during registration each year: pay in full, set up an instalment plan, or confirm your funding. Any shortfall is yours to pay. Invoices are emailed to your University account and shown in My finance in MyEd."
+      ],
+      "link": "https://registryservices.ed.ac.uk/tuition-fees/payment",
+      "source": "Registry Services - Paying your tuition fees; Registration FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "finance_contact",
+      "category": "Fees & Finance",
+      "patterns": [
+        "Who do I contact about my invoice?",
+        "I have a problem with my fee payment",
+        "Finance helpline",
+        "My instalment dates are wrong",
+        "Question about my tuition fee invoice",
+        "I can't pay my fees",
+        "I'm having financial difficulties",
+        "Fee payment problem",
+        "Who handles fee payments?",
+        "contact finance department",
+        "hardship support",
+        "I need money help"
+      ],
+      "responses": [
+        "For fee payment and invoice queries, contact Finance via EdHelp or finance.helpline@ed.ac.uk. If you're facing financial difficulty, the University's student funding team and the Students' Association Advice Place can help.",
+        "Invoice and payment questions: finance.helpline@ed.ac.uk or an EdHelp enquiry. For hardship, contact Student Funding or the Advice Place (advice@eusa.ed.ac.uk)."
+      ],
+      "link": "https://registryservices.ed.ac.uk/about/contacts",
+      "source": "Registry Services - Student Administration contacts; Finance FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "exam_timetable",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "When is my exam?",
+        "How do I find my exam timetable?",
+        "Where is my exam?",
+        "Exam dates",
+        "Exam schedule",
+        "Where can I see my exam time and room?",
+        "How do I get my timetable on my phone?",
+        "Personalised timetable",
+        "exam venue",
+        "What time is my exam?",
+        "Where do I check my exam location?",
+        "exam web timetable",
+        "class timetable",
+        "How do I see my timetable in Outlook?",
+        "Timetabler"
+      ],
+      "responses": [
+        "Your exams appear in your personalised timetable in Timetabler (timetabler.is.ed.ac.uk) and your Office 365 calendar, and you also receive an email with your exam timetable. The Exam Web Timetables (exams.is.ed.ac.uk) show date, time and location.",
+        "Check Timetabler, your Office 365 calendar or exams.is.ed.ac.uk for the date, time and location of each exam."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "exam_missing_or_changed",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "My exam is not on my timetable",
+        "My exams are not in my calendar",
+        "An exam is missing from my timetable",
+        "Do exam dates change?",
+        "My exam date changed",
+        "Exam not showing in Office 365",
+        "I can't find one of my exams",
+        "Who do I contact about my exam timetable?",
+        "exam timetable query",
+        "wrong exam on my timetable",
+        "one of my courses has no exam listed",
+        "my timetable shows an exam I didn't enrol in",
+        "the date of my exam moved",
+        "should I check my exam details again before the exam",
+        "exam disappeared from timetabler"
+      ],
+      "responses": [
+        "If exams are missing from your calendar, email examinations@ed.ac.uk with your matriculation number, course code and exam titles. If an exam isn't on the timetable at all, contact your School office first. Exam dates can change, so recheck your details regularly and just before each exam.",
+        "Missing exam? Contact your School office (not timetabled) or examinations@ed.ac.uk (not in your calendar). Always re-check dates before each exam."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "exam_clash",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "I have two exams at the same time",
+        "Exam clash",
+        "Two exams on the same day and time",
+        "My exams overlap",
+        "What do I do if my exams clash?",
+        "Timetable conflict between exams",
+        "exam conflict",
+        "Both my exams are scheduled together",
+        "Two of my papers are at 9am on the same morning",
+        "I can't sit both exams",
+        "who do I tell about an exam clash",
+        "My exam timetable has a conflict",
+        "double booked exams",
+        "scheduling conflict between two courses",
+        "I'm enrolled in two courses examined at the same hour"
+      ],
+      "responses": [
+        "First check your course enrolments; if they need amending, contact the Course Secretary for both exams or your School office. If the clash remains, email examinations@ed.ac.uk.",
+        "For an exam clash, check your enrolments with your Course Secretary or School office, then email examinations@ed.ac.uk if it isn't resolved."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "exam_rules",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "What do I need to bring to my exam?",
+        "Do I need my student card for exams?",
+        "Exam hall rules",
+        "Exam regulations",
+        "Is my exam online or in person?",
+        "Why is my exam on campus?",
+        "Can I bring my phone into the exam?",
+        "exam hall regulations",
+        "How long is my exam?",
+        "What happens at the EICC?",
+        "Where is the EICC?",
+        "how to fill in the exam script book"
+      ],
+      "responses": [
+        "Your timetable shows whether each exam is in person or online and its duration. Bring your University student ID card to every on-campus exam, read the Exam Hall regulations beforehand and arrive in good time. Some exams are held at the EICC, 150 Morrison Street (EH3 8EE), near Haymarket station. Instruction videos explain how to fill in script books and attendance forms.",
+        "For in-person exams: bring your student ID card, follow the Exam Hall regulations and arrive early. Your timetable confirms the format and duration."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "online_exam",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "Why is my online exam longer?",
+        "How long do I have to submit an online exam?",
+        "Online exam technical problem",
+        "I couldn't submit my online exam",
+        "My online exam crashed",
+        "Technical difficulties during online exam",
+        "Upload failed during exam",
+        "What do I do if my internet goes down in an online exam?",
+        "extra time to upload online exam",
+        "IT helpline during exam"
+      ],
+      "responses": [
+        "Online exams are listed as the exam duration plus 15 minutes for submission (unless continuous uploading is possible). If you have technical problems: stop working, screenshot any errors and your answers, submit as soon as you can and email all the evidence immediately. Contact your School, and IS support at is.helpline@ed.ac.uk.",
+        "Technical issue in an online exam? Take screenshots, submit as soon as possible, email the evidence straight away and contact your School and is.helpline@ed.ac.uk."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "resits",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "Do I have to register for a resit?",
+        "How much does a resit cost?",
+        "Is there a fee for resits?",
+        "Resit exam",
+        "I failed an exam, can I retake it?",
+        "Reassessment fee",
+        "Do I pay for resubmission?",
+        "When are resits?",
+        "How do resits work?",
+        "retake exam",
+        "second sitting",
+        "resit registration",
+        "I missed an exam, can I sit it later?",
+        "what happens if I don't sit an exam",
+        "can I take the exam again next year",
+        "I missed my exam, can I retake it?"
+      ],
+      "responses": [
+        "You don't need to register to resit, and there is no fee for a resit or resubmission. Your resit exams appear in your timetable like other exams; check with your School for course-specific details.",
+        "No registration and no reassessment fee are needed for resits. Check your timetable and School for the resit diet details."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "exam_adjustments",
+      "category": "Exams & Timetables",
+      "patterns": [
+        "I need extra time in my exams because of a disability",
+        "I have a learning profile",
+        "Exam adjustments for disability",
+        "Special arrangements for exams",
+        "Can I get extra time in exams?",
+        "Reasonable adjustments exams",
+        "I'm dyslexic can I get support in exams",
+        "separate room for exam",
+        "learning adjustments for assessments",
+        "How do I get exam accommodations?",
+        "schedule of adjustments",
+        "I need a separate room because of anxiety",
+        "Can I use a computer in my exam?",
+        "rest breaks during exams",
+        "my learning profile says extra time, is it applied automatically"
+      ],
+      "responses": [
+        "Extra time on your learning profile is applied to exams. For other adjustments or special arrangements, contact the Disability and Learning Support Service (disability.service@ed.ac.uk).",
+        "Exam adjustments come from your learning profile, set up with the Disability and Learning Support Service."
+      ],
+      "link": "https://registryservices.ed.ac.uk/timetabling-examinations/exams/exams-faq",
+      "source": "Registry Services - Exams FAQ",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "coursework_extension",
+      "category": "Assessment Support",
+      "patterns": [
+        "How do I get an extension?",
+        "Can I have more time for my assignment?",
+        "Coursework extension",
+        "I need more time for my essay",
+        "How do I apply for an extension?",
+        "Extension request",
+        "How many extensions can I get?",
+        "How long is an extension?",
+        "I'm sick and can't submit on time",
+        "deadline extension",
+        "Who decides on extensions?",
+        "When will I hear about my extension?",
+        "Assessment Support Tool",
+        "late submission",
+        "Do I need evidence for an extension?",
+        "How early can I ask for an extension?",
+        "I won't finish my coursework in time",
+        "extend my deadline",
+        "can i get a few more days for my report",
+        "can I get more time for my essay",
+        "can I have more time for my assignment",
+        "I need more time to finish my coursework",
+        "more time for my essay",
+        "need more time for my report"
+      ],
+      "responses": [
+        "A coursework extension gives you 4 extra days and you can request up to 3 per academic year. Apply in MyEd: Studies > Extensions and Exceptional Circumstances > Assessment Support. You can apply from 10 days before the due date up until the due date, no evidence is needed, and approval is instant when your situation is valid.",
+        "Extensions are 4 days, up to 3 times a year, requested through the Assessment Support tool in MyEd before your deadline. Extensions are available for most coursework, but not for exams or for coursework whose deadline has already passed."
+      ],
+      "link": "https://registryservices.ed.ac.uk/extensions-special-circumstances/applying-for-support",
+      "source": "Registry Services - Applying for support",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "exceptional_circumstances",
+      "category": "Assessment Support",
+      "patterns": [
+        "What are exceptional circumstances?",
+        "Special circumstances",
+        "I was ill during exams",
+        "My performance was affected by illness",
+        "I missed an exam because I was sick",
+        "How do I apply for special circumstances?",
+        "Family emergency affected my exam",
+        "Can my circumstances be taken into account?",
+        "I couldn't attend my assessment",
+        "mitigating circumstances",
+        "bereavement during exams",
+        "apply for exceptional circumstances",
+        "I need more than 4 days",
+        "I underperformed because of my situation",
+        "Do I need to provide evidence?",
+        "When will I get a decision on exceptional circumstances?",
+        "my deadline already passed and I was ill",
+        "I missed my exam, what do I do?",
+        "I missed an exam",
+        "what happens if I miss an exam",
+        "I didn't attend my exam",
+        "I couldn't sit my exam"
+      ],
+      "responses": [
+        "Exceptional Circumstances cover coursework where an extension isn't available or isn't enough (a longer extension over 4 days), exams you missed or couldn't attend, and assessments where you underperformed. Apply through Assessment Support in MyEd, up to 10 days before or after the deadline (or until your School's deadline). You must give an explanation and documentary evidence, and the decision comes towards the end of the semester once marks are published.",
+        "If circumstances outside your control affected your assessment, apply for Exceptional Circumstances in MyEd. Evidence is required and approval isn't automatic. Late arrival to Edinburgh alone is not accepted as grounds. Your Student Support Team can help you choose between an extension and Exceptional Circumstances."
+      ],
+      "link": "https://registryservices.ed.ac.uk/extensions-special-circumstances/applying-for-support",
+      "source": "Registry Services - Applying for support; Exceptional Circumstances Service",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "academic_appeal",
+      "category": "Assessment Support",
+      "patterns": [
+        "How do I appeal my grade?",
+        "Can I appeal my results?",
+        "I disagree with my mark",
+        "Academic appeal",
+        "How do I submit an appeal?",
+        "Appeal degree classification",
+        "Unfair exam result",
+        "Can I contest my grade?",
+        "Appeal against progression decision",
+        "appeal form",
+        "Who handles appeals?",
+        "complain about my result"
+      ],
+      "responses": [
+        "An appeal asks for a review of a decision such as course results, degree classification or progression. You can't appeal academic judgement just because you think you deserve a different mark, and provisional marks can't be appealed. Complete the Student Appeal Form and send it to academic.appeals@ed.ac.uk. The Advice Place offers free independent advice on appeals.",
+        "Appeals are sent to academic.appeals@ed.ac.uk using the Student Appeal Form, once results are final. Read the Student Appeal Regulations first."
+      ],
+      "link": "https://registryservices.ed.ac.uk/academic-services/students/appeals/submitting",
+      "source": "Academic Services - Submitting an appeal",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "transcript",
+      "category": "Documents",
+      "patterns": [
+        "How do I get my transcript?",
+        "Academic transcript",
+        "I need a copy of my grades",
+        "Official transcript request",
+        "How do I order a transcript?",
+        "Transcript for job application",
+        "transcript of records",
+        "HEAR document",
+        "Can someone else request my transcript?",
+        "graduate transcript",
+        "record of my marks",
+        "How to send my transcript to another university"
+      ],
+      "responses": [
+        "Current students request official documents, including transcripts, through EdHelp. Graduates from 2012 onwards can view and send their transcript/HEAR via the Alumni Portal; earlier graduates use the Academic Transcript Order Form. Transcripts can only be requested by the student or graduate, not a third party.",
+        "Transcripts: current students via EdHelp, graduates since 2012 via the Alumni Portal."
+      ],
+      "link": "https://registryservices.ed.ac.uk/order-documents/transcripts",
+      "source": "Registry Services - Academic Transcripts",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "proof_of_student_status",
+      "category": "Documents",
+      "patterns": [
+        "How do I get proof that I'm a student?",
+        "Certificate of matriculation",
+        "Proof of enrolment",
+        "Student status letter",
+        "Council tax exemption letter",
+        "Bank letter for opening an account",
+        "I need a letter confirming I'm a student",
+        "Enrolment certificate",
+        "Official documents for current students",
+        "confirmation of studies letter",
+        "attestation of enrolment",
+        "student status certificate for visa"
+      ],
+      "responses": [
+        "Current students can order official documents such as a Certificate of Matriculation (proof of student status), a Council Tax Exemption Letter, a Bank Introduction Letter (non-UK students) and transcripts. Documents can also be sent securely through the Electronic Document Service from My Student Record in MyEd.",
+        "A Certificate of Matriculation is the official proof of student status. Order it, or a council tax / bank letter, through the official documents service (current students: EdHelp)."
+      ],
+      "link": "https://registryservices.ed.ac.uk/order-documents",
+      "source": "Registry Services - Order documents",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "degree_certificate",
+      "category": "Documents",
+      "patterns": [
+        "I lost my degree certificate",
+        "Replacement degree certificate",
+        "Certified copy of my degree",
+        "How do I get a copy of my diploma?",
+        "Degree certificate damaged",
+        "Verify my degree",
+        "Employer wants to confirm my degree",
+        "When do I get my degree certificate?",
+        "copy of diploma",
+        "duplicate certificate",
+        "my degree certificate was stolen",
+        "third party degree verification",
+        "proof of my qualification for an employer"
+      ],
+      "responses": [
+        "Graduates can order a replacement certificate if theirs was lost, stolen or damaged, and a certified copy if they still hold the original. Email infopoint@ed.ac.uk with the subject 'Certified Degree Certificate' to place an order; check the official-documents pages for current processing times and fees. Employers can use Third Party Degree Verification instead.",
+        "Replacement and certified copies of degree certificates are handled by Student Administration (infopoint@ed.ac.uk). A certified copy requires you to have the original; if you don't, order a replacement."
+      ],
+      "link": "https://registryservices.ed.ac.uk/order-documents/document-authentication",
+      "source": "Registry Services - Official documents / document authentication",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "student_card",
+      "category": "Student Services",
+      "patterns": [
+        "I lost my student card",
+        "How do I replace my student ID?",
+        "Where do I get my student card?",
+        "Student card replacement",
+        "What is my student card used for?",
+        "My card is damaged",
+        "ID card not working",
+        "University card",
+        "Card help desk",
+        "Where can I get a new matriculation card?",
+        "stolen student card",
+        "card for building access",
+        "How much does a replacement card cost?",
+        "Is a new student card free?",
+        "My card expired",
+        "My card stopped working"
+      ],
+      "responses": [
+        "Your University card is your ID and gives library membership, printing, cashless catering and building access. Get a replacement at an EdHelp Service Desk in the libraries. A replacement costs £10 if your card was lost, stolen or damaged, or if you can't hand in the old one; faulty, worn or expired cards are replaced free if you bring the old card. Distance learners should contact Card Services through the EdHelp enquiry form.",
+        "Replacement cards are issued at EdHelp Service Desks in the libraries: £10 for a lost, stolen or damaged card, free for a faulty, worn or expired one when you bring the old card. Expired cards aren't replaced automatically, so ask at a desk after the expiry date."
+      ],
+      "link": "https://information-services.ed.ac.uk/help-consultancy/card/replacement",
+      "source": "Information Services - Replacement cards",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "library",
+      "category": "Student Services",
+      "patterns": [
+        "What are the library opening hours?",
+        "Is the library open 24/7?",
+        "When is the Main Library open?",
+        "Library hours",
+        "Where is the Main Library?",
+        "Can I borrow books?",
+        "Do I need my card to enter the library?",
+        "library during exams",
+        "Can I print in the library?",
+        "Library lockers",
+        "library contact",
+        "study space on campus",
+        "Is the library open during the holidays?",
+        "What time does the EdHelp desk close?",
+        "library address"
+      ],
+      "responses": [
+        "The Main Library is at 30 George Square, Edinburgh EH8 9LJ. During semester the building is open 24 hours, 7 days a week, while the EdHelp service desk inside is open 9am-6:50pm Monday to Friday and 12pm-4:50pm at weekends. Vacation hours are reduced and the building closes on some days over the festive period, so check the opening-hours page. Students are automatically library members; bring your University card. Contact: library.account@ed.ac.uk.",
+        "The Main Library building is open 24 hours during semester (reduced in vacations); the EdHelp desk inside has shorter hours. Students are automatically members and need their University card to get in. Check library.ed.ac.uk for each library's current hours."
+      ],
+      "link": "https://library.ed.ac.uk/using-library/library-opening/main-library",
+      "source": "University Library - Main Library opening hours",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "accommodation",
+      "category": "Student Services",
+      "patterns": [
+        "How do I apply for university accommodation?",
+        "Student housing",
+        "Halls of residence",
+        "Am I guaranteed accommodation?",
+        "Accommodation contact",
+        "When can I apply for accommodation?",
+        "I didn't get an accommodation offer",
+        "Where to live in Edinburgh",
+        "Accommodation guarantee deadline",
+        "private accommodation",
+        "Problem in my halls",
+        "rent payment accommodation",
+        "dorm"
+      ],
+      "responses": [
+        "You can apply for University accommodation once you've accepted an offer to study. Eligible new students who apply by the Accommodation Guarantee deadline are guaranteed a place. For questions about applications or allocation, email housingenquiries@ed.ac.uk or call +44 (0)131 651 2042. For support while living in halls, contact Residence Life (reslife@ed.ac.uk).",
+        "Accommodation is managed separately from academic services by the Accommodation team: housingenquiries@ed.ac.uk."
+      ],
+      "link": "https://www.accom.ed.ac.uk/frequently-asked-questions",
+      "source": "Accommodation, Catering & Events - FAQs",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "wellbeing_counselling",
+      "category": "Student Services",
+      "patterns": [
+        "I feel stressed",
+        "I need someone to talk to",
+        "Counselling service",
+        "Mental health support",
+        "Is there free counselling?",
+        "I'm struggling with my studies emotionally",
+        "Wellbeing adviser",
+        "Student counselling contact",
+        "I feel anxious about exams",
+        "Where is the Health and Wellbeing Centre?",
+        "I feel overwhelmed",
+        "Who can I talk to about personal problems?",
+        "How do I book a counselling session?",
+        "self referral counselling",
+        "Is counselling free for students?"
+      ],
+      "responses": [
+        "The Student Counselling Service is free for all current students, including research, international and visiting students. It offers one-to-one therapy in person, by video (Teams), by phone or by email, same-day appointments, workshops and self-help resources such as Togetherall and SilverCloud. To start, complete the Self-Referral Form on their website to arrange a consultation session. Every School also has Wellbeing Advisers. If you are in immediate danger, call 999.",
+        "You're not alone. The Student Counselling Service is free: use the Self-Referral Form on student-counselling.ed.ac.uk to arrange a consultation, or speak to your School's Wellbeing Adviser. Their Crisis Support page lists numbers to call if you need help urgently. In an emergency, call 999."
+      ],
+      "link": "https://student-counselling.ed.ac.uk/",
+      "source": "Student Counselling Service",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "disability_support",
+      "category": "Student Services",
+      "patterns": [
+        "Disability support",
+        "I have a disability, what support is there?",
+        "Disability and Learning Support Service",
+        "How do I get a schedule of adjustments?",
+        "Support for neurodivergent students",
+        "I have a long-term health condition",
+        "ADHD support",
+        "Dyslexia support",
+        "accessibility support for students",
+        "learning support service"
+      ],
+      "responses": [
+        "The Disability and Learning Support Service supports students with disabilities, neurodivergent conditions and long-term physical or mental health conditions, including setting up adjustments. Contact disability.service@ed.ac.uk or +44 (0)131 650 6828; it's based in the Health and Wellbeing Centre, Bristo Square.",
+        "Contact the Disability and Learning Support Service (disability.service@ed.ac.uk) to arrange adjustments for teaching and exams."
+      ],
+      "link": "https://www.ed.ac.uk/students/health-wellbeing",
+      "source": "Student health & wellbeing pages",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "visa_immigration",
+      "category": "Student Services",
+      "patterns": [
+        "Visa question",
+        "Student visa",
+        "Immigration enquiry",
+        "I'm an international student with a visa issue",
+        "Who do I contact about my visa?",
+        "Tier 4",
+        "Student route visa",
+        "CAS question",
+        "visa letter",
+        "Can I travel outside the UK during studies on my visa?",
+        "my visa is expiring",
+        "Can I work on a student visa?",
+        "BRP card question",
+        "immigration advice for international students",
+        "do I need a visa to study at Edinburgh",
+        "visa extension while studying"
+      ],
+      "responses": [
+        "For immigration and visa enquiries, contact the Student Immigration Service at studentimmigration@ed.ac.uk. If you need a visa, note that each programme has its own registration and immigration compliance requirements.",
+        "Visa questions go to the Student Immigration Service: studentimmigration@ed.ac.uk."
+      ],
+      "link": "https://registryservices.ed.ac.uk/about/contacts",
+      "source": "Registry Services - Student Administration contacts",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "careers",
+      "category": "Student Services",
+      "patterns": [
+        "Careers service",
+        "Help with my CV",
+        "How do I find an internship?",
+        "Job search help",
+        "Career advice",
+        "Career fair",
+        "Help finding a job after graduation",
+        "Who can review my CV?",
+        "placement opportunities",
+        "career guidance appointment",
+        "part time job while studying",
+        "How do I prepare for an interview?",
+        "What is the Edinburgh Award?",
+        "volunteering opportunities",
+        "careers support for PhD students",
+        "LinkedIn profile help"
+      ],
+      "responses": [
+        "The Careers Service supports students and graduates at any stage: CV and application help, LinkedIn profiles, interview and assessment-centre preparation, exploring career options, part-time, vacation and graduate jobs, volunteering and the Edinburgh Award, plus workshops, fairs and sector spotlights. There is dedicated support for international students, PhD and MRes students and recent graduates.",
+        "Visit careers.ed.ac.uk for CV help, interview preparation, job and internship listings, workshops and careers fairs. Use their 'Get support' page to book an appointment."
+      ],
+      "link": "https://careers.ed.ac.uk/",
+      "source": "University of Edinburgh Careers Service",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "it_support",
+      "category": "Student Services",
+      "patterns": [
+        "IT support",
+        "I can't log in to MyEd",
+        "Password reset",
+        "Wi-Fi not working",
+        "Computer problem",
+        "IS helpline",
+        "IT helpdesk hours",
+        "My university email isn't working",
+        "Learn not working",
+        "technical problem with my computer",
+        "I'm locked out of my account",
+        "eduroam setup",
+        "my laptop won't connect to the university wifi"
+      ],
+      "responses": [
+        "IT support is part of EdHelp, which covers Library, IT, Student Finance and Student Administration. Submit a request through EdHelp, or email IS support at is.helpline@ed.ac.uk (Mon-Thu 8am-8pm, Fri 8am-7pm, Sat-Sun 9am-5pm). You can also get help in person at EdHelp desks in the libraries.",
+        "For IT problems, raise an EdHelp request or email is.helpline@ed.ac.uk. During an online exam, contact IS support straight away and keep screenshots as evidence."
+      ],
+      "link": "https://edhelp.ed.ac.uk/",
+      "source": "EdHelp; Registry Services - Exams FAQ (IS helpline hours)",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "contact_edhelp",
+      "category": "Student Services",
+      "patterns": [
+        "What is EdHelp?",
+        "How do I contact EdHelp?",
+        "Where are the EdHelp desks?",
+        "Where can I ask a question in person?",
+        "I have a general question that isn't listed",
+        "Is there somewhere on campus to ask questions?",
+        "How do I raise a support request?",
+        "edhelp opening",
+        "What does EdHelp cover?",
+        "Advice Place",
+        "independent advice for students",
+        "student enquiry service",
+        "ask the university a question online"
+      ],
+      "responses": [
+        "EdHelp is the University's student enquiry service covering Library, IT, Student Finance and Student Administration. Ask a question online at askedhelp.ed.ac.uk (University login required) or raise a support request through their Get Help form. EdHelp staff also run help points in libraries across campus. For free, independent and confidential advice, the Students' Association Advice Place is separate from the University (advice@eusa.ed.ac.uk).",
+        "Start with EdHelp (edhelp.ed.ac.uk) for Library, IT, Student Finance and Student Administration questions, online or in person at the library help points."
+      ],
+      "link": "https://edhelp.ed.ac.uk/",
+      "source": "EdHelp",
+      "last_verified": "2026-12-16",
+      "context_set": ""
+    },
+    {
+      "tag": "out_of_scope",
+      "category": "Fallback",
+      "patterns": [
+        "What's the weather today?",
+        "Tell me a joke",
+        "Who won the football match?",
+        "What is the capital of France?",
+        "Can you write my essay?",
+        "Solve this math problem",
+        "What's the best restaurant in Edinburgh?",
+        "Recommend a movie",
+        "How do I cook pasta?",
+        "What's the bitcoin price?",
+        "Can you do my homework?",
+        "Who is the president of the USA?",
+        "Translate this to Spanish",
+        "What's your favourite colour?",
+        "Play some music",
+        "How old is the universe?",
+        "Book me a flight",
+        "What is love?",
+        "Write a poem",
+        "Who is the best football player?",
+        "what's the weather in Edinburgh",
+        "is it raining today",
+        "what time is it",
+        "what's the date today",
+        "how do I get to the airport",
+        "where can I buy a coffee",
+        "what's on at the cinema",
+        "how late do the buses run"
+      ],
+      "responses": [
+        "Sorry, I can only answer questions about University of Edinburgh student services (registration, exams, fees, documents, support services). For anything else, try EdHelp: https://edhelp.ed.ac.uk",
+        "That's outside what I can help with. I answer questions about registration, exams, fees, documents and student services."
+      ],
+      "link": "",
+      "source": "",
+      "last_verified": "",
+      "context_set": ""
+    }
+  ]
+}

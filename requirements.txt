@@ -1,0 +1,4 @@
+sentence-transformers>=3.0
+numpy>=1.24
+streamlit>=1.36
+ollama>=0.3

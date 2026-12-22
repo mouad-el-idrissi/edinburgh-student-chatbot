@@ -1,0 +1,36 @@
+# virtual environment
+venv/
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# secrets
+.env
+
+# runtime output
+data/unanswered_log.csv
+results/
+
+# latex build artefacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+
+# os / office
+.DS_Store
+Thumbs.db
+~$*
+
+# presentation slides are not part of the code
+presentation/
+
+# not part of the runnable project
+ALL_CODE.md
+.env.example
+prompts/system_v1.txt
+report/
+data/evaluation_results.json
